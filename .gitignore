@@ -1,0 +1,6 @@
+config.json
+logs/*
+!logs/.gitkeep
+*.tmp
+.vscode/
+.idea/
